@@ -1,0 +1,1 @@
+Ik heb alles getest. Bij de laatste push is op dit moment nog de list tags met foute fonts maar dat pas ik de volgende keer weer aan. Alle knoppen en details tags werken verder naar behoren.
