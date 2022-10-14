@@ -1,0 +1,1 @@
+De website staat **[hier](https://harsves.github.io/the-client-case/index.html)** online. De website is mobile responsive.
