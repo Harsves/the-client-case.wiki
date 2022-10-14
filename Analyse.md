@@ -1,0 +1,3 @@
+Bij de analyse fase heb ik een debriefing geschreven over de briefing. Samen met squad B hebben we besloten mijn versie te sturen naar de klant. Vervolgens hebben we met squad B overlegt wie wat ging doen. Ik was de enige die de kennisbank heb gekozen en uitgewerkt voor deze sprint. 
+
+We hebben even zitten kijken op google (tijdens/na de ontwerpfase) naar soortgelijke sites. Zo kwamen we uit op [WCAG.nl](https://wcag.nl/). Deze site gebruiken we om onze informatie van te halen. 
