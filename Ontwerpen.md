@@ -1,5 +1,10 @@
 Toen ik de opdracht kreeg had ik al meteen een idee wat ik wilde doen. Ik heb daar wat schetsen van gemaakt en heb die vervolgens snel uitgewerkt in XD
 
+<img width="590" alt="Schermafbeelding 2022-10-30 om 15 01 39" src="https://user-images.githubusercontent.com/112931845/198882757-d52a2935-6ee1-4576-bfd1-f9d4f290c40b.png">
+
+<img width="590" alt="Schermafbeelding 2022-10-30 om 15 01 55" src="https://user-images.githubusercontent.com/112931845/198882771-3b9fd140-2bf5-480c-bd6f-d1a33f6cf027.png">
+
+
 Zo heb ik gekeken naar pop-ups. Door deze uitwerking kwam ik erachter dat het onoverzichtelijk was en eigenlijk onpraktisch. 
 <img width="727" alt="Schermafbeelding 2022-10-14 om 12 46 50" src="https://user-images.githubusercontent.com/112931845/195829102-786a93c5-cb35-46be-84d9-c1414a3554cd.png">
 
